@@ -247,3 +247,28 @@ a.hero-detail:hover{color:#fff;text-decoration:underline;text-underline-offset:3
 
 /* Mantém a rolagem horizontal por toque e arraste no carrossel */
 .review-track{touch-action:auto}
+
+
+/* Ajustes de hierarquia, cores alternadas e transições onduladas entre seções */
+.hero-address{font-size:.78rem!important;opacity:.88}
+@media(max-width:560px){.hero-address{font-size:.76rem!important}}
+main>.section{position:relative;isolation:isolate;overflow:visible}
+main>.section>.wrap{position:relative;z-index:1}
+main>.section::before{
+ content:"";position:absolute;z-index:0;top:-25px;left:0;width:100%;height:27px;
+ background:var(--section-bg);
+ clip-path:polygon(
+  0 55%,5% 35%,10% 20%,15% 15%,20% 25%,25% 50%,30% 70%,35% 80%,
+  40% 70%,45% 45%,50% 25%,55% 15%,60% 25%,65% 50%,70% 70%,75% 80%,
+  80% 70%,85% 45%,90% 25%,95% 20%,100% 40%,100% 100%,0 100%
+ );
+}
+#sobre{--section-bg:#f8f4ec;background:var(--section-bg);border-top-color:transparent}
+#servicos{--section-bg:#edf6f7;background:var(--section-bg);border-top-color:transparent}
+#equipamentos{--section-bg:#12384a;background:var(--section-bg);border-top-color:transparent}
+#atendimento{--section-bg:#fff8ed;background:var(--section-bg);border-top-color:transparent}
+main>section.section.alt:not(#equipamentos):not(#avaliacoes){--section-bg:#eaf2f7;background:var(--section-bg);border-top-color:transparent}
+#avaliacoes{--section-bg:#f1edfa;background:var(--section-bg);border-top-color:transparent}
+#faq{--section-bg:#fff;background:var(--section-bg);border-top-color:transparent}
+#localizacao{--section-bg:#e8f4f2;background:var(--section-bg);border-top-color:transparent}
+@media(prefers-reduced-motion:reduce){main>.section::before{clip-path:none;height:0;top:0}}
