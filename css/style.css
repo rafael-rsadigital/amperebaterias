@@ -118,3 +118,31 @@ main>.section.alt:not(#equipamentos){background:#eaf2f7;border-color:#dce8ef}
  .header .menu a{display:block;padding:12px;color:#fff}
  .header .menu a:hover{color:#25d366}
 }
+
+
+/* Cabeçalho integrado ao topo, sem cartões individuais */
+.header{position:sticky;top:0;left:auto;width:100%;z-index:20;background:rgba(8,30,45,.78);border-bottom:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.header .nav{min-height:76px}
+.header .brand{padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;color:#fff!important}
+.header .brand img{width:42px;height:42px}
+.header .menu{padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
+.header .menu a{color:#f1f6f8}
+.header .menu a:hover{color:#25d366}
+.header .toggle{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:8px!important}
+.header .toggle span{background:#fff!important}
+@media(max-width:850px){
+ .header .nav{justify-content:space-between}
+ .header .brand{display:flex!important}
+ .header .toggle{display:flex!important;width:44px;height:44px;margin-left:auto}
+ .header nav{display:block!important;position:static}
+ .header .menu{top:76px;left:0;right:0;width:100%;padding:10px 18px!important;background:rgba(8,30,45,.96)!important;border-top:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;box-shadow:0 12px 24px rgba(5,20,32,.18)!important}
+ .header .menu.open{display:flex!important}
+ .header .menu a{padding:11px 4px;color:#fff}
+}
+@media(min-width:851px){
+ .header .nav{justify-content:space-between}
+ .header .menu{gap:23px}
+}
+@media(max-width:560px){
+ .hero{padding-top:82px}
+}
