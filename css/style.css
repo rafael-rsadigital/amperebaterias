@@ -146,3 +146,42 @@ main>.section.alt:not(#equipamentos){background:#eaf2f7;border-color:#dce8ef}
 @media(max-width:560px){
  .hero{padding-top:82px}
 }
+
+
+/* Cabeçalho: no topo aparece somente o logotipo; a navegação surge ao rolar */
+.header{
+ position:fixed;top:0;left:0;width:100%;z-index:20;
+ background:transparent!important;border:0!important;
+ box-shadow:none!important;backdrop-filter:none!important;
+ -webkit-backdrop-filter:none!important;
+ transition:background .25s ease,border-color .25s ease,backdrop-filter .25s ease;
+}
+.header .nav{min-height:88px;transition:min-height .25s ease}
+.header .brand{display:flex!important;visibility:visible;opacity:1}
+.header nav,.header .toggle{
+ visibility:hidden;opacity:0;pointer-events:none;
+ transition:opacity .2s ease,visibility .2s ease;
+}
+.header.is-scrolled{
+ background:rgba(8,30,45,.92)!important;
+ border-bottom:1px solid rgba(255,255,255,.12)!important;
+ backdrop-filter:blur(14px)!important;
+ -webkit-backdrop-filter:blur(14px)!important;
+ box-shadow:0 8px 24px rgba(5,20,32,.12)!important;
+}
+.header.is-scrolled .nav{min-height:76px}
+.header.is-scrolled nav,.header.is-scrolled .toggle{
+ visibility:visible;opacity:1;pointer-events:auto;
+}
+@media(min-width:851px){
+ .header nav{display:block}
+ .header .menu{display:flex}
+}
+@media(max-width:850px){
+ .header .nav{justify-content:space-between}
+ .header .brand{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+ .header .toggle{display:flex!important}
+ .header nav{display:block!important;position:static}
+ .header .menu{display:none!important;position:absolute;top:76px;left:0;right:0;width:100%;padding:10px 18px!important;background:rgba(8,30,45,.97)!important;border-top:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;box-shadow:0 12px 24px rgba(5,20,32,.18)!important}
+ .header .menu.open{display:flex!important}
+}
