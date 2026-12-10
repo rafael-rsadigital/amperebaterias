@@ -244,3 +244,6 @@ a.hero-detail:hover{color:#fff;text-decoration:underline;text-underline-offset:3
 .reveal-item{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
 .reveal-item.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.reveal-item{opacity:1;transform:none;transition:none}.review-track{scroll-behavior:auto}}
+
+/* Mantém a rolagem horizontal por toque e arraste no carrossel */
+.review-track{touch-action:auto}
