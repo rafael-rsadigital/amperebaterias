@@ -71,3 +71,29 @@ main>.section.alt:not(#equipamentos){background:#eaf2f7;border-color:#dce8ef}
 .about .label{color:#a96c2b}
 @media(max-width:850px){.about-grid{grid-template-columns:1fr;gap:28px}.about-photo{height:340px}}
 @media(max-width:560px){.about-photo{height:300px}.about-grid{gap:22px}}
+
+
+/* Hero escuro com contraste alto e CTA em verde WhatsApp */
+:root{--lime:#25d366}
+.hero{min-height:650px;display:flex;align-items:center;padding:112px 0 82px;background:#092536}
+.hero-grid{display:block;width:min(calc(100% - 40px),var(--width))}
+.hero-grid>div{max-width:790px}
+.hero-background-video{height:100%;object-fit:cover;object-position:center 52%;filter:saturate(1.08) brightness(.72)}
+.hero-video-overlay{inset:0;height:100%;background:linear-gradient(90deg,rgba(4,22,34,.88) 0%,rgba(5,27,41,.72) 58%,rgba(5,27,41,.48) 100%)}
+.hero h1{color:#fff}
+.hero .kicker{color:#a9efc2}
+.hero p{color:#e0ebef;max-width:650px}
+.hero .primary{background:#25d366;border-color:#25d366;color:#07351c}
+.hero .primary:hover{background:#1ebe5d;border-color:#1ebe5d}
+.hero .secondary{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.55);color:#fff}
+.hero .secondary:hover{background:rgba(255,255,255,.16);border-color:#fff}
+@media(max-width:560px){
+ .hero{min-height:780px;padding:126px 0 76px;align-items:center}
+ .hero-grid{width:calc(100% - 32px)}
+ .hero-background-video{height:100%;object-position:center 50%;object-fit:cover;filter:saturate(1.1) brightness(.62)}
+ .hero-video-overlay{height:100%;background:linear-gradient(180deg,rgba(4,22,34,.66) 0%,rgba(4,22,34,.78) 50%,rgba(4,22,34,.94) 100%)}
+ .hero h1{font-size:clamp(2.35rem,10vw,3.25rem);margin:18px 0 20px;max-width:14ch}
+ .hero p{font-size:1.04rem;max-width:31ch}
+ .hero .actions{margin-top:48px;gap:14px}
+ .hero .actions .btn{min-height:54px}
+}
