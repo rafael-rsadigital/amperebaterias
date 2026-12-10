@@ -97,3 +97,24 @@ main>.section.alt:not(#equipamentos){background:#eaf2f7;border-color:#dce8ef}
  .hero .actions{margin-top:48px;gap:14px}
  .hero .actions .btn{min-height:54px}
 }
+
+
+/* Correções finais: vídeo mais visível, botão WhatsApp e menu mobile */
+.hero-background-video{filter:saturate(1.12) brightness(.98)}
+.hero-video-overlay{background:linear-gradient(90deg,rgba(4,22,34,.42) 0%,rgba(5,27,41,.30) 58%,rgba(5,27,41,.20) 100%)}
+.wa{background:#25d366;color:#fff}
+@media(max-width:560px){
+ .hero-background-video{filter:saturate(1.12) brightness(.95)}
+ .hero-video-overlay{height:100%;background:linear-gradient(180deg,rgba(4,22,34,.28) 0%,rgba(4,22,34,.40) 52%,rgba(4,22,34,.66) 100%)}
+}
+@media(max-width:850px){
+ .header .nav{justify-content:space-between}
+ .header .brand{display:flex!important}
+ .header .toggle{display:flex!important;margin-left:auto;position:relative;z-index:12;width:48px;height:46px;align-items:center;justify-content:center;gap:5px;background:rgba(12,35,52,.88);border:1px solid rgba(255,255,255,.3);border-radius:13px;box-shadow:0 8px 24px rgba(5,20,32,.22)}
+ .header .toggle span{background:#fff}
+ .header nav{display:block!important;position:static}
+ .header .menu{display:none!important;position:absolute;top:66px;left:14px;right:14px;width:auto;z-index:11;flex-direction:column;gap:0;padding:10px;background:#10283c;border:1px solid rgba(255,255,255,.18);border-radius:14px;box-shadow:0 16px 40px rgba(5,20,32,.3)}
+ .header .menu.open{display:flex!important}
+ .header .menu a{display:block;padding:12px;color:#fff}
+ .header .menu a:hover{color:#25d366}
+}
