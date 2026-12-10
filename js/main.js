@@ -22,7 +22,7 @@ if(track&&progress&&progressFill){
   else if(direction<0&&track.scrollLeft<=4)track.scrollTo({left:max,behavior:'smooth'});
   else track.scrollBy({left:step()*direction,behavior:'smooth'});
  };
- const start=()=>{if(autoTimer||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;autoTimer=window.setInterval(()=>{if(!paused)move(1)},4200)};
+ const start=()=>{if(autoTimer||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;autoTimer=window.setInterval(()=>{if(!paused)move(1)},3200)};
  const stop=()=>{if(autoTimer){window.clearInterval(autoTimer);autoTimer=null}};
  track.addEventListener('scroll',updateProgress,{passive:true});
  track.addEventListener('click',event=>{
