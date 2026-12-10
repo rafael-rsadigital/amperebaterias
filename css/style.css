@@ -185,3 +185,21 @@ main>.section.alt:not(#equipamentos){background:#eaf2f7;border-color:#dce8ef}
  .header .menu{display:none!important;position:absolute;top:76px;left:0;right:0;width:100%;padding:10px 18px!important;background:rgba(8,30,45,.97)!important;border-top:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;box-shadow:0 12px 24px rgba(5,20,32,.18)!important}
  .header .menu.open{display:flex!important}
 }
+
+
+/* Navegação visível desde o início; somente o fundo da barra entra após a rolagem */
+@media(min-width:851px){
+ .header nav{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+ .header .menu{display:flex!important;align-items:center;gap:23px}
+ .header .menu a{color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.35)}
+}
+@media(max-width:850px){
+ .header .nav{width:min(calc(100% - 32px),var(--width));min-height:88px;display:flex;align-items:center;justify-content:space-between}
+ .header .brand{display:flex!important;visibility:visible!important;opacity:1!important}
+ .header .toggle{display:flex!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+ .header nav{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;position:static}
+ .header .menu{display:none!important;position:absolute;top:76px;left:16px;right:16px;width:auto;padding:10px 18px!important;background:rgba(8,30,45,.97)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:12px!important;box-shadow:0 12px 24px rgba(5,20,32,.18)!important}
+ .header .menu.open{display:flex!important}
+ .header .menu a{color:#fff}
+}
+.header.is-scrolled .brand{color:#fff!important}
