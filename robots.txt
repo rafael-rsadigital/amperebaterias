@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amperebateriasguaruja.vercel.app/sitemap.xml
+Sitemap: https://assistenciaampere.com.br/sitemap.xml
