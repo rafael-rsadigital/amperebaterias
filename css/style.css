@@ -284,3 +284,25 @@ main>section.section.alt:not(#equipamentos):not(#avaliacoes){--section-bg:#eaf2f
 .final{--section-bg:#f1f6f7;background:var(--section-bg)}
 #localizacao>.map,#localizacao>.wrap,.final>.wrap{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){#localizacao::before,.final::before{clip-path:none;height:0;top:0}}
+
+
+/* Ondulação única e contínua: curva SVG para um acabamento mais orgânico */
+main>.section::before,#localizacao::before,.final::before{
+ height:34px;
+ top:-33px;
+ clip-path:none;
+ background-color:transparent;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23f8f4ec' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E");
+ background-size:100% 100%;
+ background-repeat:no-repeat;
+}
+/* A cor da curva acompanha o fundo de cada seção */
+#sobre::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23f8f4ec' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#servicos::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23edf6f7' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#equipamentos::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%2312384a' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#atendimento::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23fff8ed' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+main>section.section.alt:not(#equipamentos):not(#avaliacoes)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23eaf2f7' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#avaliacoes::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23f1edfa' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#faq::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+#localizacao::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23e8f4f2' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+.final::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23f1f6f7' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
