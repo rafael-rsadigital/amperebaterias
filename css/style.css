@@ -306,3 +306,12 @@ main>section.section.alt:not(#equipamentos):not(#avaliacoes)::before{background-
 #faq::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
 #localizacao::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23e8f4f2' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
 .final::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath fill='%23f1f6f7' d='M0 18 C260 18 350 2 620 4 C880 6 1000 27 1220 22 C1320 20 1380 15 1440 15 L1440 40 L0 40 Z'/%3E%3C/svg%3E")}
+
+/* Links para as páginas específicas de serviço */
+.service-page-nav{margin-top:30px;padding:24px 26px;border:1px solid #d7e7eb;border-radius:12px;background:rgba(255,255,255,.72)}
+.service-page-nav>h3{margin-bottom:16px;color:var(--ink)}
+.service-page-links{display:flex;flex-wrap:wrap;gap:10px}
+.service-page-links .btn{min-height:44px;font-size:.87rem}
+.foot{grid-template-columns:1.3fr 1fr 1.15fr .8fr}
+@media(max-width:850px){.foot{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.service-page-nav{padding:20px 16px}.service-page-links{flex-direction:column}.service-page-links .btn{width:100%}.foot{display:block}}
