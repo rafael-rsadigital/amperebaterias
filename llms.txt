@@ -32,10 +32,11 @@ A Ampére atende no Guarujá e na Baixada Santista, com serviços especializados
 Guarujá e Baixada Santista, São Paulo.
 
 ## Páginas e informações
-- Página inicial: https://assistenciaampere.com.br/
-- Conserto de Bateria de Lítio no Guarujá: https://assistenciaampere.com.br/conserto-bateria-litio-guaruja/
-- Baterias para Patinetes e Scooters Elétricas: https://assistenciaampere.com.br/baterias-patinete-scooter-eletrica/
-- Montagem e Reparo de Baterias de Lítio: https://assistenciaampere.com.br/montagem-reparo-bateria-litio/
+As páginas do site possuem finalidades distintas:
+- Página inicial — apresentação da Ampére e visão geral da assistência técnica em baterias de lítio: https://assistenciaampere.com.br/
+- Conserto de bateria de lítio — informações específicas sobre diagnóstico, sintomas, componentes e possibilidades de reparo: https://assistenciaampere.com.br/conserto-bateria-litio-guaruja/
+- Baterias para patinetes e scooters elétricas — assistência direcionada às baterias desses veículos de mobilidade elétrica: https://assistenciaampere.com.br/baterias-patinete-scooter-eletrica/
+- Montagem e reparo de baterias de lítio — montagem sob medida, dimensionamento e avaliação de conversões para lítio: https://assistenciaampere.com.br/montagem-reparo-bateria-litio/
 - Perfil da empresa no Google: https://www.google.com/maps/place/Amp%C3%A9re/
 
 ## Observação
