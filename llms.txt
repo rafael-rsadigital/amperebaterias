@@ -41,6 +41,7 @@ As páginas do site possuem finalidades distintas:
 - Conserto de bateria de scooter elétrica — avaliação de células, BMS, carregamento e autonomia: https://assistenciaampere.com.br/conserto-bateria-scooter-eletrica-guaruja/
 - Dicas — índice de conteúdos informativos sobre baterias de lítio e mobilidade elétrica: https://assistenciaampere.com.br/dicas/
 - Artigo: patinete elétrico não carrega — possíveis causas, cuidados e orientação sobre avaliação técnica: https://assistenciaampere.com.br/dicas/patinete-eletrico-nao-carrega/
+- Artigo: bateria de scooter elétrica perdeu autonomia — fatores que podem reduzir a distância percorrida, cuidados e avaliação técnica: https://assistenciaampere.com.br/dicas/bateria-scooter-perdeu-autonomia/
 - Perfil da empresa no Google: https://www.google.com/maps/place/Amp%C3%A9re/
 
 ## Observação
