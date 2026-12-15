@@ -37,7 +37,10 @@ As páginas do site possuem finalidades distintas:
 - Conserto de bateria de lítio — informações específicas sobre diagnóstico, sintomas, componentes e possibilidades de reparo: https://assistenciaampere.com.br/conserto-bateria-litio-guaruja/
 - Baterias para patinetes e scooters elétricas — assistência direcionada às baterias desses veículos de mobilidade elétrica: https://assistenciaampere.com.br/baterias-patinete-scooter-eletrica/
 - Montagem e reparo de baterias de lítio — montagem sob medida, dimensionamento e avaliação de conversões para lítio: https://assistenciaampere.com.br/montagem-reparo-bateria-litio/
-- Conserto de bateria de patinete elétrico — diagnóstico e reparo de baterias para patinetes no Guarujá: https://assistenciaampere.com.br/conserto-bateria-patinete-eletrico-guaruja/\n- Conserto de bateria de scooter elétrica — avaliação de células, BMS, carregamento e autonomia: https://assistenciaampere.com.br/conserto-bateria-scooter-eletrica-guaruja/\n- Perfil da empresa no Google: https://www.google.com/maps/place/Amp%C3%A9re/
+- Conserto de bateria de patinete elétrico — diagnóstico e reparo de baterias para patinetes no Guarujá: https://assistenciaampere.com.br/conserto-bateria-patinete-eletrico-guaruja/
+- Conserto de bateria de scooter elétrica — avaliação de células, BMS, carregamento e autonomia: https://assistenciaampere.com.br/conserto-bateria-scooter-eletrica-guaruja/
+- Artigo: patinete elétrico não carrega — possíveis causas, cuidados e orientação sobre avaliação técnica: https://assistenciaampere.com.br/patinete-eletrico-nao-carrega/
+- Perfil da empresa no Google: https://www.google.com/maps/place/Amp%C3%A9re/
 
 ## Observação
 A viabilidade de reparos, substituições e conversões depende de avaliação técnica e compatibilidade com o equipamento.
