@@ -1,27 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://assistenciaampere.com.br/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/conserto-bateria-litio-guaruja/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/baterias-patinete-scooter-eletrica/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/montagem-reparo-bateria-litio/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/conserto-bateria-patinete-eletrico-guaruja/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/conserto-bateria-scooter-eletrica-guaruja/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/dicas/</loc>
-  </url>
-  <url>
-    <loc>https://assistenciaampere.com.br/dicas/patinete-eletrico-nao-carrega/</loc>
-  </url>
+  <url><loc>https://assistenciaampere.com.br/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/conserto-bateria-litio-guaruja/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/baterias-patinete-scooter-eletrica/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/montagem-reparo-bateria-litio/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/conserto-bateria-patinete-eletrico-guaruja/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/conserto-bateria-scooter-eletrica-guaruja/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/dicas/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/dicas/patinete-eletrico-nao-carrega/</loc></url>
+  <url><loc>https://assistenciaampere.com.br/dicas/bateria-scooter-perdeu-autonomia/</loc></url>
 </urlset>
