@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/patinete-eletrico-nao-carrega/",
+      "destination": "/dicas/patinete-eletrico-nao-carrega/",
+      "permanent": true
+    }
+  ]
+}
